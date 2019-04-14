@@ -9,4 +9,4 @@ This is the documentation for the features/methods and stuff this library adds f
 
 # For Developers
 * [[Getting Started|Getting-Started]]
-* [[Functions]]
+* [[Features]]
