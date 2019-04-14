@@ -8,5 +8,5 @@ We have made it public for anyone else to use, as it could be useful for others.
 This is the documentation for the features/methods and stuff this library adds for anyone who wants to use it.
 
 # For Developers
-[[Getting Started|Getting-Started]]
-[[Functions]]
+* [[Getting Started|Getting-Started]]
+* [[Functions]]
