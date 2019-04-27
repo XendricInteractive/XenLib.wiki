@@ -2,3 +2,5 @@ Here's a list of the stuff the library adds that you can use. Click on the links
 
 # Features
 * [[OreDictHelper]]
+* [[ItemBase]]
+* [[BlockBase]]
