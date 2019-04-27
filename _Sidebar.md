@@ -2,3 +2,5 @@
 * [[Getting Started|Getting-Started]]
 * [[Features]]
   * [[OreDictHelper]]
+  * [[ItemBase]]
+  * [[BlockBase]]
