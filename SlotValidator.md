@@ -1,3 +1,7 @@
+---
+redirect_from: "/ISlotValidator/"
+---
+
 **ISlotValidator** interface and the **SlotValidator** class is for block containers that have recipes and slots. This will only allow an item to be put into a slot if it's apart of a recipe, or if you specifically want an item in the slot.
 
 `isItemValid` takes in an itemstack and returns true or false if the item is allowed in the slot.
