@@ -11,7 +11,7 @@
     * [[BlockEdible]]
     * [[BlockUsable]]
   * [[EnumDyeColorHelper]]
-  * [[WrenchHelper]]
+  * [[WrenchHandler]]
   * [[CreativeTabsHelper]]
   * [[ISlotValidator]]
   * [[Util Class/Other Features|Util-Class]]
