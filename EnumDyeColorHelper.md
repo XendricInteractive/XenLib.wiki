@@ -1,4 +1,4 @@
-EnumDyeColorHelper class is used to get an EnumDyeColor value from the OreDictionary of items with an entry of `dye<Inset color name here>` (dyeCyan, dyeBlue, dyeBlack, dyePurple, etc.)
+**EnumDyeColorHelper** class is used to get an EnumDyeColor value from the OreDictionary of items with an entry of `dye<Inset color name here>` (dyeCyan, dyeBlue, dyeBlack, dyePurple, etc.)
 
 It takes in an item stack, which should be an item you're holding, and checks to see if it has a OreDictionary registry for the item, and if specifically for a dye, it will return a EnumDyeColor based upon that.
 
