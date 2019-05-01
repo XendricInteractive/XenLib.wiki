@@ -3,7 +3,7 @@ WrenchHandler class can be used if you want to be able to use wrenches from othe
 `holdingWrench` takes in a EntityPlayer, and `isWrench` takes in an ItemStack. The `holdingWrench` method uses the `isWrench` method.
 
 # Examples
-In an `onBlockActivated` method of a block (which has an EntityPlayer parameter), you can use this feature for wrenches in general to do stuff to your block. The wrench from whatever mod should have the `doesSneakBypassUse` method in it's class in order to work properly.
+In an `onBlockActivated` method of a block (which has an EntityPlayer parameter), you can use this feature for wrenches in general to do stuff to your block. The wrench from whatever mod should have the `doesSneakBypassUse` method in it's class in order to work properly for sneaking usage.
 
 ```
 if(player.isSneaking()){
