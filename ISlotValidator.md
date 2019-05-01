@@ -53,5 +53,5 @@ I know, some advanced logic and code going on here. If you want to know more/see
 # References
 * [ISlotValidator](https://github.com/XendricInteractive/XenLib/blob/1.12.2/src/main/java/net/xendric/xenlib/common/container/parts/ISlotValidator.java)
 * [SlotValidator](https://github.com/XendricInteractive/XenLib/blob/1.12.2/src/main/java/net/xendric/xenlib/common/container/parts/SlotValid.java)
-* [ContainerCondenser](https://github.com/MCE626/LittleUtilities/blob/1.12.2/src/main/java/mce/lu/common/container/ContainerCondenser.java)(From LittleUtilities)
-* [CondenserRecipes](https://github.com/MCE626/LittleUtilities/blob/1.12.2/src/main/java/mce/lu/common/core/recipes/CondenserRecipes.java)(From LittleUtilities)
+* [ContainerCondenser](https://github.com/MCE626/LittleUtilities/blob/1.12.2/src/main/java/mce/lu/common/container/ContainerCondenser.java) (From LittleUtilities)
+* [CondenserRecipes](https://github.com/MCE626/LittleUtilities/blob/1.12.2/src/main/java/mce/lu/common/core/recipes/CondenserRecipes.java) (From LittleUtilities)
