@@ -13,6 +13,6 @@
   * [[EnumDyeColorHelper]]
   * [[WrenchHandler]]
   * [[CreativeTabsHelper]]
-  * [[ISlotValidator]]
+  * [[SlotValidator]]
   * [[Particle Manager|Particle-Manager]]
   * [[Util Class/Other Features|Util-Class]]
