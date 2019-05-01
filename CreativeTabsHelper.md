@@ -1,4 +1,4 @@
-CreativeTabsHelper will allow you to make creative tabs with this library, complete with a tab icon, search bar functionality and even changing the label color.
+**CreativeTabsHelper** will allow you to make creative tabs with this library, complete with a tab icon, search bar functionality and even changing the label color.
 
 # Examples
 Put this in your main mod class file.
