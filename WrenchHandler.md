@@ -6,8 +6,8 @@ WrenchHandler class can be used if you want to be able to use wrenches from othe
 In an `onBlockActivated` method of a block (which has an EntityPlayer parameter), you can use this feature for wrenches in general to do stuff to your block. The wrench from whatever mod should have the `doesSneakBypassUse` method in it's class in order to work properly for sneaking usage.
 
 ```
-if(player.isSneaking()){
-    if(WrenchHandler.holdingWrench(player)){
+if(player.isSneaking()) {
+    if(WrenchHandler.holdingWrench(player)) {
         player.sendMessage(new TextComponentString("You're sneaking and holding a wrench!"));
     }
 }
