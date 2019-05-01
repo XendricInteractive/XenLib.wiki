@@ -13,6 +13,6 @@ Here's a list of the stuff the library adds that you can use. Click on the links
 * [[EnumDyeColorHelper]]
 * [[WrenchHandler]]
 * [[CreativeTabsHelper]]
-* [[ISlotValidator]]
+* [[SlotValidator]]
 * [[Particle Manager|Particle-Manager]]
 * [[Util Class/Other Features|Util-Class]]
