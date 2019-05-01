@@ -9,10 +9,11 @@ This is from [DyeEvent](https://github.com/MCE626/LittleUtilities/blob/1.12.2/sr
 ItemStack heldItem = e.getEntityPlayer().getHeldItemMainHand();
 EnumDyeColor color = EnumDyeColorHelper.byOreDictDyeName(heldItem);
 
-for(int i = 0; i < 16; ++i){
-    for(ItemStack stack : OreDictionary.getOres("dye" + Util.dyes[15 - i])){
-        if(heldItem.getItem() == stack.getItem(){
-
+for(int i = 0; i < 16; ++i) {
+    for(ItemStack stack : OreDictionary.getOres("dye" + Util.dyes[15 - i])) {
+        if(heldItem.getItem() == stack.getItem() {
+            ((EntityWolf) e.getTarget()).setCollarColor(color);
+        }
     }
 }
 ```
