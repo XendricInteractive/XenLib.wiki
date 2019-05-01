@@ -1,4 +1,4 @@
-**Util** has some, well, useful stuff to use for anyone who wants to!
+**Util** has some, well, useful stuff to use for anyone who wants to use it!
 
 # Data Types
 ### String[] dyes
@@ -18,14 +18,14 @@ public static EnumDyeColor[] enumDyes = { EnumDyeColor.BLACK, EnumDyeColor.RED, 
 ```
 
 # Methods
-### itemStacksEqualWithWildcard
+### itemStacksEqualWithWildcard(ItemStack, ItemStack)
 This method takes in two item stack and compares them if they're the same, item damage doesn't matter. Returns a boolean.
 
-### getBlockFromMod
+### getBlockFromMod(String, String)
 This method takes in two strings. First one for the mod id, and the second of the block registry name. Then returns the boolean if it finds that it exists in the forge registries.
 
-### getItemFromMod
+### getItemFromMod(String, String)
 This method takes in two strings. First one for the mod id, and the second of the item registry name. Then returns the boolean if it finds that it exists in the forge registries.
 
-### doesMethodExist
+### doesMethodExist(Class<?>, String)
 This method takes in a class and a string. It will look into the class, and get a list of methods and compares the name of the methods in the class to the string you provided. Returns boolean.
