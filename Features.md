@@ -3,6 +3,13 @@ Here's a list of the stuff the library adds that you can use. Click on the links
 # Features
 * [[ItemBase]]
 * [[BlockBase]]
+  * [[BlockBoundsBase]]
+  * [[BlockContainerBase]]
+  * [[BlockDirectionalBase]]
+  * [[BlockFarmlandBase]]
+  * [[BlockPaneBase]]
+  * [[BlockEdible]]
+  * [[BlockUsable]]
 * [[EnumDyeColorHelper]]
 * [[WrenchHandler]]
 * [[CreativeTabsHelper]]
