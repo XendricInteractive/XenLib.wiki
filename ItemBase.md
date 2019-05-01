@@ -1,4 +1,4 @@
-ItemBase is a class that extends item, but implements IModelRegister so the item can be correctly rendered by the mod.
+**ItemBase** is a class that extends item, but implements IModelRegister so the item can be correctly rendered by the mod.
 It takes in a string for the registry name and a list for items so you can register it into Forge to show up in game.
 
 You can also add a tool tip to the item where you set attributes and stuff to the item.
