@@ -21,4 +21,4 @@ To register your item into the game, do this in your pre-initialization event in
 Blocks are done this way too, except they have 2 lists to add them to.
 
 # References
-[ItemBlock Class](https://github.com/XendricInteractive/XenLib/blob/1.12.2/src/main/java/net/xendric/xenlib/common/core/item/ItemBase.java)
+[ItemBase Class](https://github.com/XendricInteractive/XenLib/blob/1.12.2/src/main/java/net/xendric/xenlib/common/core/item/ItemBase.java)
