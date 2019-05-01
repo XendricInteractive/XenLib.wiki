@@ -14,4 +14,5 @@
   * [[WrenchHandler]]
   * [[CreativeTabsHelper]]
   * [[ISlotValidator]]
+  * [[Particle Manager|Particle-Manager]]
   * [[Util Class/Other Features|Util-Class]]
