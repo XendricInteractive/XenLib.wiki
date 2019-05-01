@@ -5,7 +5,7 @@ You can also add a tool tip to the item where you set attributes and stuff to th
 
 # Examples
 ```
-public static final List<Item> ITEMS = new ArrayList<Item();
+public static final List<Item> ITEMS = new ArrayList<Item>();
 
 public static final Item WRENCH = new Wrench("xendric_wrench", ITEMS).setToolTip("Common Wrench").setCreativeTab(CreativeTabs.TOOLS);
 public static final Item RANDOM_STICK = new ItemBase("random_stick", ITEMS).setCreativeTab(CreativeTabs.TOOLS);
