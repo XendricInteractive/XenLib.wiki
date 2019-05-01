@@ -1,4 +1,4 @@
-BlockBase is a class that extends block, but implements IModelRegister so the item can be correctly rendered by the mod.
+**BlockBase** is a class that extends block, but implements IModelRegister so the item can be correctly rendered by the mod.
 It takes in a string for the registry name, block material, a list for blocks so you can register it into Forge, and a list for items so you can register it to show up in game. Optionally, after these, you can add a sound type to the block.
 
 You can also add a tool tip to the item where you set attributes and stuff to the block.
