@@ -1,4 +1,4 @@
-WrenchHandler class can be used if you want to be able to use wrenches from other mods on your blocks. It has 2 methods, both of which are booleans.
+**WrenchHandler** class can be used if you want to be able to use wrenches from other mods on your blocks. It has 2 methods, both of which are booleans.
 
 `holdingWrench` takes in a EntityPlayer, and `isWrench` takes in an ItemStack. The `holdingWrench` method uses the `isWrench` method.
 
