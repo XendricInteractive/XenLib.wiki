@@ -1,5 +1,5 @@
 BlockBase is a class that extends block, but implements IModelRegister so the item can be correctly rendered by the mod.
-It takes in a string for the registry name, block material, a list for blocks so you can register it into forge, and a list for items so you can register it to show up in game. Optionally, after these, you can add a sound type to the block.
+It takes in a string for the registry name, block material, a list for blocks so you can register it into Forge, and a list for items so you can register it to show up in game. Optionally, after these, you can add a sound type to the block.
 
 You can also add a tool tip to the item where you set attributes and stuff to the block.
 
@@ -24,4 +24,4 @@ To register your block into the game, do this in your pre-initialization event i
 Items are done this way too and you need to have the item list for your blocks so Forge can make an item for of your blocks for inventories and such.
 
 # References
-[BlockBase Class](https://github.com/XendricInteractive/XenLib/blob/1.12.2/src/main/java/net/xendric/xenlib/common/core/block/BlockBase.java)
+* [BlockBase Class](https://github.com/XendricInteractive/XenLib/blob/1.12.2/src/main/java/net/xendric/xenlib/common/core/block/BlockBase.java)
