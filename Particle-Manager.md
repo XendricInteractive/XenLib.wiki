@@ -8,4 +8,4 @@ ParticleManager.spawnParticle(world, pos.getX(), pos.getY(), pos.getZ(), new Par
 Here `spawnParticle` takes in; world, x y and z coords, a particle class, then three floats for red, green and blue, a float for scaling the particle by, a max age for the particle in an integer, and lastly a boolean should you want it to cycle through a series of the same particle (like the explosion or smoke goes from large particle to smaller ones. Kinda like an animation.)
 
 # References
-* [Particle Manager](https://github.com/MCE626/LittleUtilities/blob/1.12.2/src/main/java/mce/lu/client/core/handler/ParticleManager.java)
+* [Particle Manager Class](https://github.com/MCE626/LittleUtilities/blob/1.12.2/src/main/java/mce/lu/client/core/handler/ParticleManager.java)
