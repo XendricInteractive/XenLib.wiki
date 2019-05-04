@@ -17,7 +17,7 @@ public static final Block PAPER_BLOCK = new BlockBase("paper_block", Material.GR
 The block takes in a string for the registry name, a block material, then first the block list and then the item list. You can also add a sound type to the block after that, as seen for the `PAPER_BLOCK`.
 
 ### Registering
-To register your block into the game, do this in your pre-initialization event in the main mod class file:
+To register your blocks into the game, do this in your pre-initialization event in the main mod class file:
 
 `ForgeRegistries.BLOCKS.registerAll(ModBlocks.BLOCKS.toArray(new Block[0]));`
 
