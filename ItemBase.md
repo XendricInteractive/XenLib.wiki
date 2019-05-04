@@ -14,7 +14,7 @@ public static final Item RANDOM_STICK = new ItemBase("random_stick", ITEMS).setC
 `ITEMS` is a list where you put items into to register with Forge. The wrench class here is a separate class that extends ItemBase. This whole thing is added by the mod so we don't have to rewrite the rendering stuff for items and blocks in each of our mods, this mod handles that. If we use ItemBase for any items we make, this mod will handle the rendering for it, because of the IModelRegister the ItemBase class implements.
 
 ### Registering
-To register your item into the game, do this in your pre-initialization event in the main mod class file:
+To register your items into the game, do this in your pre-initialization event in the main mod class file:
 
 `ForgeRegistries.ITEMS.registerAll(ModItems.ITEMS.toArray(new Item[0]));`
 
