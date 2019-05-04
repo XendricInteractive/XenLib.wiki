@@ -7,8 +7,8 @@ For containers and tile entity blocks. This example is taken from LittleUtilitie
 
 ### Container Class
 ```
-public class ContainerTechBlock extends Container implements ISlotValidator{
-	public ContainerTechBlock(InventoryPlayer playerInv, IInventory tileInv){
+public class ContainerTechBlock extends Container implements ISlotValidator {
+	public ContainerTechBlock(InventoryPlayer playerInv, IInventory tileInv) {
 		this.addSlotToContainer(new SlotValid(this, tileInv, 0, 56, 35)); // validator, inv, slotIndex, x, y
 	}
 
@@ -33,11 +33,10 @@ public class TechBlockRecipes {
 			if (compareStacks(stack, entry.getKey()))
 				return entry.getValue();
 		}
-
 		return ItemStack.EMPTY;
 	}
 
-	public static boolean isRecipe(ItemStack stack){
+	public static boolean isRecipe(ItemStack stack) {
 		return instance().getRecipeResult(input) != null;
 	}
 }
