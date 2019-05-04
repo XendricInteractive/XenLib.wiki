@@ -19,7 +19,7 @@ public static EnumDyeColor[] enumDyes = { EnumDyeColor.BLACK, EnumDyeColor.RED, 
 
 # Methods
 ### itemStacksEqualWithWildcard(ItemStack, ItemStack)
-This method takes in two item stack and compares them if they're the same, item damage doesn't matter. Returns a boolean.
+This method takes in two item stacks and compares them if they're the same, item damage doesn't matter. Returns a boolean.
 
 ### getBlockFromMod(String, String)
 This method takes in two strings. First one for the mod id, and the second of the block registry name. Then returns the boolean if it finds that it exists in the forge registries.
