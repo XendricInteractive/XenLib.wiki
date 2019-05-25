@@ -8,6 +8,7 @@
     * [[BlockDirectionalBase]]
     * [[BlockFarmlandBase]]
     * [[BlockPaneBase]]
+    * [[BlockOreBase]]
     * [[BlockEdible]]
     * [[BlockUsable]]
   * [[EnumDyeColorHelper]]
