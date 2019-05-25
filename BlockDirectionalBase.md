@@ -48,7 +48,9 @@ public AxisAlignedBB getBoundingBox(IBlockState state, IBlockAccess source, Bloc
 ```
 
 And do the same for a method called
-```getCollisionBoundingBox(IBlockState state, IBlockAccess world, BlockPos pos)```
+```
+getCollisionBoundingBox(IBlockState state, IBlockAccess world, BlockPos pos)
+```
 if you want the collision to be the same. However for the spike block from LittleUtilities, I wanted it collision-less like tall grass, so I set the return of that method to be `NULL_AABB` or just `null`.
 
 Several more methods need to be added dealing with the facing and metadata stuff and whatnot.
