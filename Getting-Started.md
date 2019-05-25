@@ -32,8 +32,9 @@ This Util class will be from XenLib and the "mod_id" is your mod id for the mod 
 ## Registering Blocks and Items
 I suggest you have a class to put all blocks and items and stuff. You'll need two array lists, one for blocks, one for items.
 
-Take a look at LittleUtilities classes to see what I mean here.
-[Blocks](https://github.com/MCE626/LittleUtilities/blob/1.12.2/src/main/java/mce/lu/common/block/ModBlocks.java) | [Items](https://github.com/MCE626/LittleUtilities/blob/1.12.2/src/main/java/mce/lu/common/item/ModItems.java)
+Take a look at LittleUtilities classes to see what I mean here. Or some wiki pages on here go over this briefly.
+* [Blocks](https://github.com/MCE626/LittleUtilities/blob/1.12.2/src/main/java/mce/lu/common/block/ModBlocks.java) | [Items](https://github.com/MCE626/LittleUtilities/blob/1.12.2/src/main/java/mce/lu/common/item/ModItems.java)
+* [[BlockBase Page|BlockBase]] | [[ItemBase Page|ItemBase]]
 
 
 Then in the pre initialization event method of the main base class file, add these:
