@@ -62,7 +62,7 @@ public IBlockState withRotation(IBlockState state, Rotation rot) {
 	return state.withProperty(FACING, rot.rotate((EnumFacing) state.getValue(FACING)));
 }
 ```
-^ This returns the blockstate witht he given rotation from the passed blockstate.
+^ This returns the blockstate with the given rotation from the passed blockstate.
 
 ```
 @Override
