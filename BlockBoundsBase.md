@@ -14,3 +14,6 @@ Similar to the BlockBase, it takes in the two ArrayLists for blocks and items. T
 * Max Z
 
 For the max parameters, they are calculated like: `1d - maxZ`. So the number you add in for the max values are subtracted from `1`. Putting them as `1d` will result in it being `0d`.
+
+# References
+* [BlockBoundsBase](https://github.com/XendricInteractive/XenLib/blob/1.12.2/src/main/java/net/xendric/xenlib/common/core/block/BlockBoundsBase.java)
