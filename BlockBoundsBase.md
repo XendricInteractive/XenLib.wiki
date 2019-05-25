@@ -1,4 +1,4 @@
-'BlockBoundsBase' is a class that extends 'BlockBase' and allows you to set the bounds/model of the block, like how you can do with slabs. It takes in a min xyz and max xyz, which are all double data types. The example below is taken from LittleUtilities and the model of this block is slightly smaller than a normal block, similar to soul sand.
+**BlockBoundsBase** is a class that extends **BlockBase** and allows you to set the bounds/model of the block, like how you can do with slabs. It takes in a min xyz and max xyz, which are all double data types. The example below is taken from LittleUtilities and the model of this block is slightly smaller than a normal block, similar to soul sand.
 
 # Examples
 ```
