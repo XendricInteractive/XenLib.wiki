@@ -139,7 +139,9 @@ public int getMetaFromState(IBlockState state) {
 ```
 ^ These deal with the metadata stuff and the property value FACING and blockstate stuff.
 
-Yeah there's a lot here.. You can take a look at some vanilla minecraft's blocks that do similar stuff, or you can look at LittleUtilities' spike block class. Just note that the spike block class has more stuff because it has a transparent block, the model isn't a full block and also changes with the rotation. Additionally, I'll link to the blockstate file for the spike block for doing the model and texturing correctly.
+Yeah there's a lot here.. You can take a look at some vanilla minecraft's blocks that do similar stuff, or you can look at LittleUtilities' spike block class. Just note that the spike block class has more stuff because it has a transparent block, the model isn't a full block and also changes with the rotation.
+
+Additionally, I'll link to the blockstate file for the spike block for doing the model and texturing correctly.
 
 # References
 * [BlockDirectionalBase Class](https://github.com/XendricInteractive/XenLib/blob/1.12.2/src/main/java/net/xendric/xenlib/common/core/block/BlockDirectionalBase.java) 
