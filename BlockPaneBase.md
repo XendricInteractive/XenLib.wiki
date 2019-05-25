@@ -13,5 +13,6 @@ The last parameter is a boolean and if it's set to true, the block will drop its
 You'll still need to do stuff with the blockstate files. I won't be posting all that code here, as it's a lot and several different files. So I'll just link them. Again, you can also look at vanilla minecraft's files for glass pane and iron bars.
 
 # References
-* []()
-* []()
+* [BlockPaneBase Class](https://github.com/XendricInteractive/XenLib/blob/1.12.2/src/main/java/net/xendric/xenlib/common/core/block/BlockPaneBase.java)
+* [LittleUtilities GoldBars Blockstate File](https://github.com/MCE626/LittleUtilities/blob/1.12.2/src/main/resources/assets/littleutilities/blockstates/gold_bars.json)
+* [LittleUtilities GoldBars Model Files](https://github.com/MCE626/LittleUtilities/tree/1.12.2/src/main/resources/assets/littleutilities/models/block)
