@@ -11,6 +11,7 @@
     * [[BlockOreBase]]
     * [[BlockEdible]]
     * [[BlockUsable]]
+  * [[Generating Ores|BlockOreBase#generating-ores]]
   * [[EnumDyeColorHelper]]
   * [[WrenchHandler]]
   * [[CreativeTabsHelper]]
