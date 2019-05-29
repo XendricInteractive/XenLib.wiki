@@ -12,6 +12,7 @@ Here's a list of the stuff the library adds that you can use. Click on the links
     * [[BlockOreBase]]
     * [[BlockEdible]]
     * [[BlockUsable]]
+  * [[Block Models]]
   * [[Generating Ores|BlockOreBase#generating-ores]]
   * [[EnumDyeColorHelper]]
   * [[WrenchHandler]]
